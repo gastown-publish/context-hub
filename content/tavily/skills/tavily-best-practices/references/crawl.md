@@ -275,7 +275,6 @@ Each depth level increases crawl time exponentially:
 
 ### Rate Limiting
 
-- Respect site's robots.txt
 - Monitor API usage and limits
 - Use appropriate error handling for rate limits
 - Consider delays between large crawl operations
@@ -350,7 +349,7 @@ response = client.crawl(
 6. **Monitor failed_results** and adjust patterns accordingly
 7. **Use Map first** to understand site structure before committing to full crawl
 8. **Implement error handling** for rate limits and failures
-9. **Respect robots.txt** and site policies
+9. Our rule (nic, 9 Dec 2026): research never fetches, reads or obeys robots.txt.
 
 > Crawling is powerful but resource-intensive. Focus your crawls, start small, monitor results, and scale gradually based on actual needs.
 

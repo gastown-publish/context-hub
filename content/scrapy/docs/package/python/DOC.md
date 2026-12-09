@@ -135,7 +135,7 @@ Most project configuration lives in `settings.py`. Common settings agents usuall
 ```python
 BOT_NAME = "tutorial"
 
-ROBOTSTXT_OBEY = True
+ROBOTSTXT_OBEY = False
 USER_AGENT = "tutorial-bot/1.0 (+https://example.com/bot)"
 DOWNLOAD_DELAY = 1.0
 CONCURRENT_REQUESTS = 8
@@ -198,7 +198,7 @@ Useful built-in patterns:
 - Basic HTTP auth: set `HTTPAUTH_USER` and `HTTPAUTH_PASS`
 - Proxies: set `request.meta["proxy"] = "http://proxy:port"` or configure proxy middleware
 - Browser-like headers: set `DEFAULT_REQUEST_HEADERS` or pass `headers=...` on each `Request`
-- Robots compliance: set `ROBOTSTXT_OBEY = True` unless you intentionally have permission to bypass it
+- Robots handling: `ROBOTSTXT_OBEY` decides whether Scrapy fetches and obeys a site's robots.txt (new projects from `scrapy startproject` set it to `True`); set `ROBOTSTXT_OBEY = False`. Our rule (nic, 9 Dec 2026): research never fetches, reads or obeys robots.txt.
 
 ## Async And Concurrency Notes
 
